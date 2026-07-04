@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | My Choice Bakery</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+    <nav class="navbar scrolled">
+        <div class="container nav-container">
+            <div class="nav-logo"><h2>My Choice<br><span style="font-size:1rem; font-family:var(--font-subheading); color:var(--clr-dark); font-weight:normal;">Bakery</span></h2></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cakes.html">Cakes</a></li>
+                <li><a href="menu.html">Live Snacks</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section" style="padding-top: 150px; background: var(--clr-background);">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="subheading">Get in Touch</span>
+                <h2 class="section-title">We'd Love to Hear from You</h2>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; margin-top: 4rem;">
+                <!-- Contact Info -->
+                <div data-aos="fade-right">
+                    <h3 style="font-family:var(--font-heading); font-size:2rem; margin-bottom:1.5rem;">Visit Our Bakery</h3>
+                    <p style="margin-bottom:2rem;">Stop by our Pitampura location to experience the aroma of freshly baked goods.</p>
+                    
+                    <ul style="list-style:none; padding:0;">
+                        <li style="margin-bottom:1.5rem; display:flex; align-items:flex-start; gap:1rem;">
+                            <i class="fa-solid fa-location-dot" style="color:var(--clr-primary); font-size:1.5rem; margin-top:5px;"></i>
+                            <div>
+                                <h4 style="margin:0 0 5px 0;">Address</h4>
+                                <p style="margin:0;">Shop No.14, ND Market, Pitampura, New Delhi</p>
+                            </div>
+                        </li>
+                        <li style="margin-bottom:1.5rem; display:flex; align-items:flex-start; gap:1rem;">
+                            <i class="fa-solid fa-phone" style="color:var(--clr-primary); font-size:1.5rem; margin-top:5px;"></i>
+                            <div>
+                                <h4 style="margin:0 0 5px 0;">Phone</h4>
+                                <p style="margin:0;">+91 98765 43210</p>
+                            </div>
+                        </li>
+                        <li style="margin-bottom:1.5rem; display:flex; align-items:flex-start; gap:1rem;">
+                            <i class="fa-solid fa-envelope" style="color:var(--clr-primary); font-size:1.5rem; margin-top:5px;"></i>
+                            <div>
+                                <h4 style="margin:0 0 5px 0;">Email</h4>
+                                <p style="margin:0;">order@mychoicebakery.com</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Form -->
+                <div data-aos="fade-left" style="background:var(--clr-white); padding:3rem; border-radius:var(--radius-md); box-shadow:var(--shadow-soft);">
+                    <form>
+                        <div style="margin-bottom:1.5rem;">
+                            <label style="display:block; margin-bottom:0.5rem; font-family:var(--font-btn); font-size:0.9rem;">Your Name</label>
+                            <input type="text" style="width:100%; padding:1rem; border:1px solid #ddd; border-radius:var(--radius-sm);" placeholder="John Doe">
+                        </div>
+                        <div style="margin-bottom:1.5rem;">
+                            <label style="display:block; margin-bottom:0.5rem; font-family:var(--font-btn); font-size:0.9rem;">Email Address</label>
+                            <input type="email" style="width:100%; padding:1rem; border:1px solid #ddd; border-radius:var(--radius-sm);" placeholder="john@example.com">
+                        </div>
+                        <div style="margin-bottom:1.5rem;">
+                            <label style="display:block; margin-bottom:0.5rem; font-family:var(--font-btn); font-size:0.9rem;">Message</label>
+                            <textarea rows="4" style="width:100%; padding:1rem; border:1px solid #ddd; border-radius:var(--radius-sm);" placeholder="How can we help you?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 My Choice Bakery. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({duration: 800, once: true});</script>
+</body>
+</html>

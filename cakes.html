@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Cakes | My Choice Bakery</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/products.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar scrolled">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <h2>My Choice<br><span style="font-size:1rem; font-family:var(--font-subheading); color:var(--clr-dark); font-weight:normal;">Bakery</span></h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="has-mega-menu">
+                    <a href="cakes.html" class="active">Cakes <i class="fa-solid fa-chevron-down" style="font-size:0.7rem;"></i></a>
+                    <!-- Mega menu omitted for brevity, but same as index -->
+                </li>
+                <li><a href="menu.html">Live Snacks</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">Our Story</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header" style="padding-top: 150px; padding-bottom: 50px; background: var(--clr-background); text-align: center;">
+        <div class="container">
+            <span class="subheading">Freshly Baked</span>
+            <h1 class="section-title">Our Cakes</h1>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="section" style="padding-top: 0; background: var(--clr-background);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 30px;">
+                <!-- Product 1 -->
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-badges"><span class="product-badge">Best Seller</span></div>
+                    <div class="product-img-wrap"><img src="assets/images/hero_cake_1783157660586.png" alt="Cake"></div>
+                    <div class="product-info">
+                        <h3 class="product-title">Luxury Chocolate Truffle</h3>
+                        <div class="product-price">₹850</div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-img-wrap"><img src="assets/images/wedding_cake_1783157669725.png" alt="Cake"></div>
+                    <div class="product-info">
+                        <h3 class="product-title">Elegant White Floral</h3>
+                        <div class="product-price">₹2500</div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-img-wrap"><img src="assets/images/bento_cake_1783157681157.png" alt="Cake"></div>
+                    <div class="product-info">
+                        <h3 class="product-title">Korean Minimal Bento</h3>
+                        <div class="product-price">₹450</div>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-img-wrap"><img src="assets/images/hero_cake_1783157660586.png" alt="Cake"></div>
+                    <div class="product-info">
+                        <h3 class="product-title">Dark Forest Delight</h3>
+                        <div class="product-price">₹750</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 My Choice Bakery. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({duration: 800, once: true});</script>
+</body>
+</html>

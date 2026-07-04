@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Snacks Menu | My Choice Bakery</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/products.css">
+</head>
+<body>
+
+    <nav class="navbar scrolled">
+        <div class="container nav-container">
+            <div class="nav-logo"><h2>My Choice<br><span style="font-size:1rem; font-family:var(--font-subheading); color:var(--clr-dark); font-weight:normal;">Bakery</span></h2></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cakes.html">Cakes</a></li>
+                <li><a href="menu.html" class="active">Live Snacks</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">Our Story</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header" style="padding-top: 150px; padding-bottom: 50px; background: var(--clr-background); text-align: center;">
+        <div class="container">
+            <span class="subheading">Hot & Fresh</span>
+            <h1 class="section-title">Live Snacks Menu</h1>
+            <p>From Paneer Patties to Chinese Starters</p>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top: 0; background: var(--clr-background);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 30px;">
+                <!-- Snack 1 -->
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-img-wrap"><img src="assets/images/bakery_interior_1783157694076.png" alt="Snack"></div>
+                    <div class="product-info">
+                        <h3 class="product-title">Paneer Tikka Sandwich</h3>
+                        <div class="product-price">₹120</div>
+                    </div>
+                </div>
+                <!-- Snack 2 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-img-wrap"><img src="assets/images/bakery_interior_1783157694076.png" alt="Snack"></div>
+                    <div class="product-info">
+                        <h3 class="product-title">Veg Loaded Pizza</h3>
+                        <div class="product-price">₹250</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 My Choice Bakery. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({duration: 800, once: true});</script>
+</body>
+</html>
