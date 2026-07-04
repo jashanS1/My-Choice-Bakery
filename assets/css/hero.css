@@ -1,0 +1,118 @@
+/* Hero Section */
+.hero {
+    height: 100vh;
+    min-height: 800px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding-top: 5rem;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    background-color: var(--clr-dark);
+}
+
+.hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.6;
+    transform: scale(1.05);
+    transition: transform 10s ease;
+}
+
+.hero:hover .hero-bg img {
+    transform: scale(1.1);
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(26,26,26,0.9) 0%, rgba(26,26,26,0.4) 100%);
+    z-index: -1;
+}
+
+.hero-content {
+    max-width: 800px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-title {
+    font-size: 4.5rem;
+    color: var(--clr-white);
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+    text-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: var(--clr-accent);
+    margin-bottom: 2.5rem;
+    max-width: 600px;
+    font-weight: 300;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+
+.hero-actions .btn {
+    padding: 16px 40px;
+    font-size: 1rem;
+}
+
+.trust-badges {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    color: var(--clr-white);
+}
+
+.badge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    background: rgba(255,255,255,0.1);
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-pill);
+    backdrop-filter: blur(5px);
+}
+
+.badge i {
+    color: var(--clr-primary);
+}
+
+/* Floating Elements */
+.floating-element {
+    position: absolute;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.6;
+    animation: float 6s ease-in-out infinite;
+}
+
+.floating-1 { top: 20%; right: 10%; animation-delay: 0s; width: 60px; filter: drop-shadow(0 10px 10px rgba(0,0,0,0.2)); }
+.floating-2 { bottom: 15%; right: 25%; animation-delay: 2s; width: 80px; filter: blur(2px); }
+.floating-3 { top: 30%; right: 40%; animation-delay: 4s; width: 40px; }
+
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(5deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}

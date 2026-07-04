@@ -1,0 +1,97 @@
+/* Responsive Design */
+
+/* Tablet & Smaller */
+@media (max-width: 991px) {
+    .container {
+        padding: 0 var(--space-sm);
+    }
+
+    .hero-title {
+        font-size: 3.5rem;
+    }
+    
+    .nav-links {
+        display: none; /* Mobile menu will handle this */
+    }
+
+    .mobile-menu-btn {
+        display: block;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+    html {
+        font-size: 14px;
+    }
+
+    .hero-title {
+        font-size: 2.8rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .trust-badges {
+        flex-wrap: wrap;
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Floating Mobile Widgets */
+    .mobile-widgets {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        display: flex;
+        z-index: var(--z-fixed);
+        box-shadow: 0 -5px 20px rgba(0,0,0,0.1);
+    }
+
+    .widget-btn {
+        flex: 1;
+        padding: 1rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.5rem;
+        font-family: var(--font-btn);
+        font-weight: 600;
+        text-transform: uppercase;
+        color: var(--clr-white);
+    }
+
+    .widget-order {
+        background-color: var(--clr-primary);
+    }
+
+    .widget-whatsapp {
+        background-color: #25D366;
+    }
+
+    /* Adjust body padding for mobile widgets */
+    body {
+        padding-bottom: 60px;
+    }
+    
+    .custom-cursor {
+        display: none; /* Disable custom cursor on mobile */
+    }
+}
